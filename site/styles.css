@@ -1,0 +1,177 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #000000;
+  text-align: center;
+  font-family: "Arial", sans-serif;
+}
+
+.screen.error {
+  background-color: #e74c3c;
+}
+
+.screen.success {
+  background-color: #2ecc71;
+}
+
+.title {
+  font-size: 6rem;
+  margin: 20px 0 15px 0;
+  color: #ffffff;
+  text-shadow: 2px 2px 6px rgba(255, 255, 255, 0.2);
+}
+
+.button {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease,
+    box-shadow 0.3s ease;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  outline: none;
+  margin-top: 30px;
+}
+
+/* Welcome */
+
+.price-box {
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 10px rgba(255, 255, 255, 0.2);
+  margin-bottom: 30px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.price-info {
+  font-size: 2.5rem;
+  color: #000000;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  display: inline-block;
+}
+
+.rate-text {
+  color: #ff5733;
+  font-style: italic;
+  font-weight: 600;
+  margin-right: 8px;
+}
+
+.per-hour {
+  color: #3498db;
+  font-weight: 400;
+}
+
+/* Entrance */
+
+.error-message {
+  font-size: 5rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.info-text {
+  font-size: 5rem;
+  color: #ffffff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.countdown {
+  color: black;
+  font-weight: bold;
+  font-size: 3rem;
+  margin-top: 10px;
+}
+
+/* Car plate */
+
+.plate-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ffffff;
+  border: 3px solid #000000;
+  border-radius: 8px;
+  padding: 10px 30px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  width: 300px;
+  height: 100px;
+  position: relative;
+}
+
+.euro-band {
+  position: absolute;
+  left: 0;
+  height: 100%;
+  width: 50px;
+  background-color: #003399;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 4px 0 0 4px;
+}
+
+.euro-stars {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  margin-bottom: 25px;
+  margin-right: 4px;
+}
+
+.star {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background-color: yellow;
+  border-radius: 50%;
+}
+
+.plate-text {
+  font-size: 3rem;
+  color: #000000;
+  font-weight: bold;
+  letter-spacing: 5px;
+  margin-left: 60px;
+}
+
+/* Exit */
+
+.message {
+  font-size: 2rem;
+  color: #ff5733;
+  margin: 10px 0;
+}
+
+.goodbye-message {
+  font-size: 4rem;
+  color: #ffffff;
+}

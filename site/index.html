@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Car parking multiplier" />
+    <title>Car Parking Multiplier</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="welcome" class="screen">
+      <div class="price-box">
+        <p class="price-info">
+          <span class="rate-text">Rate: </span>2 EUROS
+          <span class="per-hour">per hour</span>
+        </p>
+      </div>
+      <h1 class="title">Welcome to Freiburg Central Parking</h1>
+      <button id="open-gate" class="button">Open Gate</button>
+    </div>
+
+    <div id="entrance" class="screen" hidden>
+      <div id="plate" class="plate-box">
+        <div class="euro-band">
+          <div class="euro-stars">
+            <div class="star" style="top: 0%; left: 50%"></div>
+            <div class="star" style="top: 15%; left: 85%"></div>
+            <div class="star" style="top: 50%; left: 100%"></div>
+            <div class="star" style="top: 85%; left: 85%"></div>
+            <div class="star" style="top: 100%; left: 50%"></div>
+            <div class="star" style="top: 85%; left: 15%"></div>
+            <div class="star" style="top: 50%; left: 0%"></div>
+            <div class="star" style="top: 15%; left: 15%"></div>
+          </div>
+          <span>A</span>
+        </div>
+        <p id="plate-text" class="plate-text"></p>
+      </div>
+      <h1 id="entrance-text"></h1>
+      <h2 id="countdown" class="countdown" hidden></h2>
+    </div>
+
+    <script src="parking.js"></script>
+    <script src="welcome.js"></script>
+  </body>
+</html>
